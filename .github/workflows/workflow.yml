@@ -22,11 +22,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # → Linting: bricht bei Warnungen/Fehlern ab (fail-fast)
+      # → Linting: bricht bei Warnungen/Fehlern ab
       - name: Lint
         run: npx eslint . --max-warnings=0
 
-      # → Tests: bricht bei Testfehlern ab (CI-Modus)
+      # → Tests: bricht bei Testfehlern ab 
       - name: Test
         env:
           CI: 'true'
